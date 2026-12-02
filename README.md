@@ -1,9 +1,8 @@
-
 # Quantitative Finance Notes
 
 Personal study notes and Python implementations in quantitative finance, developed as part of my MSc Computational Finance studies at King's College London.
 
-This repository combines mathematical foundations, financial modelling, and numerical methods through Jupyter Notebooks.
+This repository combines mathematical foundations, financial modelling, and numerical methods through Jupyter Notebooks, with a focus on understanding the intuition behind financial models and applying them in Python.
 
 ## Topics
 
@@ -49,7 +48,7 @@ This repository combines mathematical foundations, financial modelling, and nume
 - Scalar and multidimensional Itô's lemma
 - Exact GBM solution and Brownian motion on a circle
 
-### [07. Black–Scholes and Delta Hedging](07-Black-Sholes-and-Delta-Hedging.ipynb)
+### [07. Black–Scholes and Delta Hedging](07-Black-Scholes-and-Delta-Hedging.ipynb)
 
 - No-arbitrage pricing and self-financing replication strategies
 - Continuous-time option pricing under the Black–Scholes model
@@ -59,10 +58,34 @@ This repository combines mathematical foundations, financial modelling, and nume
 - Derivation of the Black–Scholes partial differential equation using Itô's lemma
 - Discrete-time hedging simulations and replication errors
 
+### [08. Finite Difference Method](08-Finite-Difference-Method.ipynb)
+
+- Numerical approximation of derivatives using finite differences
+- Forward, backward, and central difference schemes
+- Truncation error, convergence, and numerical stability
+- Explicit Euler, Implicit Euler, and Crank–Nicolson methods
+- Finite-difference discretisation of the Black–Scholes PDE
+- Boundary and terminal conditions for option pricing
+- Numerical option pricing using matrix methods and Python
+
+### [09. Risk-Neutral Pricing and Monte Carlo](09-Monte-Carlo.ipynb)
+
+- Martingales, conditional expectations, and zero-drift processes
+- Feynman–Kac theorem and its connection to pricing PDEs
+- Physical versus risk-neutral probability measures
+- Risk-neutral valuation and the Black–Scholes pricing formula
+- Monte Carlo simulation of stock prices under risk-neutral GBM
+- Pricing European, digital, Asian, and barrier options
+- Monte Carlo estimators, standard errors, and confidence intervals
+- Sampling error, convergence, and time-discretisation effects
+- Delta estimation using central differences and common random numbers
+
 ## Tools
 
-Python · NumPy · Matplotlib · Jupyter Notebook
+Python · NumPy · SciPy · Matplotlib · Jupyter Notebook
 
 ## About
 
-This repository is continuously updated as I progress through quantitative finance topics, with an emphasis on understanding the mathematical intuition and implementing financial models in Python.
+This repository is continuously updated as I progress through quantitative finance topics.
+
+My focus is on developing a solid understanding of mathematical concepts, connecting theoretical models with financial applications, and implementing numerical methods in Python.
